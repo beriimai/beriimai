@@ -1,10 +1,7 @@
 
 <img src="koi/koi.gif" width="256" alt="My koi" />
-## Code, curiosity & accessibility
 
 <div align="center">
-
-# Mahi
 
 > Frontend or full-stack engineer
 
