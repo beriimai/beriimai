@@ -1,4 +1,5 @@
-## Hi there 👋
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/48874a23-e9af-4111-9858-49045c75c580" />
+
 
 <!--
 **beriimai/beriimai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
