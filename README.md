@@ -1,9 +1,8 @@
-
+a koi that grows with me <3
 <img src="koi/koi.gif" width="256" alt="My koi" />
 
 <div align="center">
 
-> Frontend or full-stack engineer
 
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=beriimai"><img src="https://www.gitskins.com/api/section/hero?username=beriimai&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F130361830%3Fu%3Def07b6768aef74d3f7766058585f62a8cf8b96e9%26v%3D4" alt="beriimai hero visual" /></a>
